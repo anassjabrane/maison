@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="presence">Presence</div>
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Prise de présence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-container  ">
+        <aside class="sidebar">
+            <h1 class="app-title"></h1>
+            <nav class="bg-white border-b border-gray-200">
+                <ul>
+                    <li><a href="#" class="nav-link">Apprenants</a></li>
+                    <li><a href="#" class="nav-link active">Présence</a></li>
+                    <li><a href="#" class="nav-link">Historique</a></li>
+                    <li><a href="#" class="nav-link">Statistique</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="content-header">
+                <h2 class="page-title">Prise de présence quotidienne</h2>
+                
+                <div class="date-container">
+                    <label for="attendance-date">Date</label>
+                    <input type="text" id="attendance-date" value="11/12/2025" readonly>
+                    <button class="calendar-icon">📅</button>
+                </div>
+                
+                <button class="btn-save">Enregistrer</button>
+            </header>
+
+            <form class="attendance-form">
+                
+                <div class="student-card">
+                    <div class="student-info">
+                        <p class="student-name">Anass Jabrane</p>
+                        <p class="student-class">Class 1</p>
+                    </div>
+                    
+                    <div class="status-options">
+                        <label class="radio-label present">
+                            <input type="radio" name="status_anass_1" value="Present" checked>
+                            Présent
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="status_anass_1" value="Absent">
+                            Absent
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="status_anass_1" value="Late">
+                            En retard
+                        </label>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-info">
+                        <p class="student-name">Anass Jabrane</p>
+                        <p class="student-class">Class 1</p>
+                    </div>
+                    
+                    <div class="status-options">
+                        <label class="radio-label">
+                            <input type="radio" name="status_anass_2" value="Present">
+                            Présent
+                        </label>
+                        <label class="radio-label absent">
+                            <input type="radio" name="status_anass_2" value="Absent" checked>
+                            Absent
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="status_anass_2" value="Late">
+                            En retard
+                        </label>
+                    </div>
+                </div>
+
+                <div class="student-card late-details-card">
+                    <div class="student-info">
+                        <p class="student-name">Anass Jabrane</p>
+                        <p class="student-class">Class 1</p>
+                    </div>
+                    
+                    <div class="status-options">
+                        <label class="radio-label">
+                            <input type="radio" name="status_anass_3" value="Present">
+                            Présent
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="status_anass_3" value="Absent">
+                            Absent
+                        </label>
+                        <label class="radio-label late">
+                            <input type="radio" name="status_anass_3" value="Late" checked>
+                            En retard
+                        </label>
+                    </div>
+
+                    <div class="late-details">
+                        <div class="time-input-group">
+                            <label for="arrival-time-3">Heure d'arrivée (HH:MM)</label>
+                            <input type="text" id="arrival-time-3" value="11:37" class="time-input">
+                        </div>
+                        <div class="reason-input-group">
+                            <label for="late-reason-3">Motif du retard</label>
+                            <input type="text" id="late-reason-3" value="rendez-vous médical" class="reason-input">
+                        </div>
+                    </div>
+                </div>
+
+                </form>
+            
+        </main>
+    </div>
+
+</body>
+</html>
+    
+</body>
+</html>
